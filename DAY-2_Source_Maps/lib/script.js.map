@@ -1,0 +1,35 @@
+{
+  "version": 3,
+  "file": "script.js",
+  "names": [
+    "container",
+    "React",
+    "createElement",
+    "className",
+    "id",
+    "src",
+    "style",
+    "width",
+    "backgroundColor",
+    "borderRadius",
+    "padding",
+    "htmlFor",
+    "type",
+    "console",
+    "log",
+    "root",
+    "ReactDOM",
+    "createRoot",
+    "document",
+    "querySelector",
+    "render"
+  ],
+  "sources": [
+    "../script.js"
+  ],
+  "sourcesContent": [
+    "const container = (\n  <div className=\"container\" id=\"container\">\n    <section>\n      <p>The library for web and native user interfaces</p>\n      <img\n        src=\"https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg\"\n        style={{\n          width: 300,\n          backgroundColor: 'teal',\n          borderRadius: 8,\n          padding: 16,\n        }}\n      />\n    </section>\n    <section>\n      <form>\n        <div className=\"input-group\">\n          <label htmlFor=\"username\">Username</label>\n          <input id=\"username\" />\n        </div>\n        <div className=\"input-group\">\n          <label htmlFor=\"password\">Password</label>\n          <input id=\"password\" type=\"password\" />\n        </div>\n      </form>\n    </section>\n  </div>\n)\n\nconsole.log(container);\n\nconst root = ReactDOM.createRoot(document.querySelector('#root'))\n\nroot.render(container)"
+  ],
+  "mappings": "AAAA,MAAMA,SAAS,gBACbC,KAAA,CAAAC,aAAA;EAAKC,SAAS,EAAC,WAAW;EAACC,EAAE,EAAC;AAAW,gBACvCH,KAAA,CAAAC,aAAA,+BACED,KAAA,CAAAC,aAAA,YAAG,gDAAiD,CAAC,eACrDD,KAAA,CAAAC,aAAA;EACEG,GAAG,EAAC,oEAAoE;EACxEC,KAAK,EAAE;IACLC,KAAK,EAAE,GAAG;IACVC,eAAe,EAAE,MAAM;IACvBC,YAAY,EAAE,CAAC;IACfC,OAAO,EAAE;EACX;AAAE,CACH,CACM,CAAC,eACVT,KAAA,CAAAC,aAAA,+BACED,KAAA,CAAAC,aAAA,4BACED,KAAA,CAAAC,aAAA;EAAKC,SAAS,EAAC;AAAa,gBAC1BF,KAAA,CAAAC,aAAA;EAAOS,OAAO,EAAC;AAAU,GAAC,UAAe,CAAC,eAC1CV,KAAA,CAAAC,aAAA;EAAOE,EAAE,EAAC;AAAU,CAAE,CACnB,CAAC,eACNH,KAAA,CAAAC,aAAA;EAAKC,SAAS,EAAC;AAAa,gBAC1BF,KAAA,CAAAC,aAAA;EAAOS,OAAO,EAAC;AAAU,GAAC,UAAe,CAAC,eAC1CV,KAAA,CAAAC,aAAA;EAAOE,EAAE,EAAC,UAAU;EAACQ,IAAI,EAAC;AAAU,CAAE,CACnC,CACD,CACC,CACN,CACN;AAEDC,OAAO,CAACC,GAAG,CAACd,SAAS,CAAC;AAEtB,MAAMe,IAAI,GAAGC,QAAQ,CAACC,UAAU,CAACC,QAAQ,CAACC,aAAa,CAAC,OAAO,CAAC,CAAC;AAEjEJ,IAAI,CAACK,MAAM,CAACpB,SAAS,CAAC",
+  "ignoreList": []
+}

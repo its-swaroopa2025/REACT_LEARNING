@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Parcel cache
+.parcel-cache/
+**/.parcel-cache/
+
+# Build files
+dist/
+
+# Environment variables
+.env
+.env.local
