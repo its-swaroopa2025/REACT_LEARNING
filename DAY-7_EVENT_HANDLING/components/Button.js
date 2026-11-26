@@ -1,6 +1,6 @@
 const Button = ({ imageUrl,buttonName,clickHandler }) => {
   return (
-    <button title={buttonName} onClick={clickHandler}
+    <button  onClick={clickHandler}
      style={{ width: "100px", height: "100px" }}>
       <img
         src={imageUrl}

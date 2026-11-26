@@ -31,16 +31,9 @@ root.render(<AppleCounter/>)
     root.render(<AppleCounter/>)
       }
 
-
-        
-    
-    
-   
    
   }
  
-
-
   return (
     <div>
     <section style={
