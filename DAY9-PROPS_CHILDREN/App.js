@@ -1,13 +1,13 @@
-
 import AppleCounter from './components/AppleCounter'
 import Counter from './components/Counter'
 const App = ({root})=>{
 
     return (
+        
         <div>
-           <Counter>
+           { true && <Counter>
 <AppleCounter  />
-           </Counter>
+           </Counter> }
             
         </div>
     )

@@ -4,7 +4,7 @@ const Button = ({ imageUrl,clickHandler ,children}) => {
     <button  onClick={clickHandler}
      style={{ width: "100px", height: "100px" }}>
       <img
-        src={imageUrl}
+        src={imageUrl} 
         alt={children}
         width="60"
         height="60"
